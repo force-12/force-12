@@ -1,13 +1,19 @@
 <p align="center">
-<img src="./stream.webp" width="100%" alt="M. Irfan Rahman, @force-12. Seoul by night above Kim Dokja, Yoo Joonghyuk and Han Sooyoung."/><br/>
+<img src="./rail.webp" width="100%" alt="M. Irfan Rahman · Night train crossing Seoul beneath falling stars" align="top"/><br/>
+<img src="./portraits.webp" width="100%" alt="M. Irfan Rahman, @force-12. Seoul by night above Kim Dokja, Yoo Joonghyuk and Han Sooyoung."/><br/>
 <sub>Omniscient Reader's Viewpoint · Original AI-generated fan art</sub>
 </p>
 
-[![Public GitHub activity snapshot, 26 December 2026. Two public repositories. Orca #82884 merged with two lines added in one file.](./archive.webp)](https://github.com/force-12?tab=overview)
+<p align="center">
+<img src="./activity.svg" width="100%" alt="Star Stream · GitHub activity"/><br/>
+<a href="https://github.com/force-12?tab=overview"><img src="https://ghchart.rshah.org/238ce0/force-12" width="100%" alt="Public contribution calendar for force-12"/></a><br/>
+<sub><a href="https://github.com/force-12?tab=overview">View the current contribution graph on GitHub</a></sub>
+</p>
 
 <h1 align="center">Hi, I'm Irfan ⚔️</h1>
 <p align="center"><img src="./type.svg" width="520" alt="Information Systems · Developer"/></p>
 <p align="center">
+<img src="./stories.webp" width="100%" alt="Blue pages joining a constellation, golden blade arcs and flowing violet ink"/><br/>
 <img src="./0.webp" width="216" alt="Kim Dokja reading his phone"/> <img src="./1.webp" width="216" alt="Yoo Joonghyuk drawing his sword"/> <img src="./2.webp" width="216" alt="Han Sooyoung surrounded by pages"/>
 </p>
 <p align="center"><b>M. Irfan Rahman · Information Systems student · Developer</b></p>
@@ -56,6 +62,6 @@ The chapter text lives in Markdown. WebP keeps the illustrated panels compact, a
 
 ### 🌌 GitHub activity
 
-The calendar above is a snapshot from **26 December 2026**. [See my current contributions](https://github.com/force-12?tab=overview) or [browse my repositories](https://github.com/force-12?tab=repositories).
+The calendar refreshes automatically through GHChart. Cached activity may lag behind [GitHub](https://github.com/force-12?tab=overview).
 
 ![The next chapter awaits](./final.svg)
