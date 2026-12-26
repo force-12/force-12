@@ -1,6 +1,7 @@
 <p align="center">
-<img src="./seoul-night.gif" width="100%" alt="M. Irfan Rahman · Night train crossing Seoul" align="top"/><br/>
-<img src="./portraits.webp" width="100%" alt="Omniscient Reader's Viewpoint · Kim Dokja, Yoo Joonghyuk and Han Sooyoung"/>
+<img src="./midnight.gif" width="100%" alt="M. Irfan Rahman · A night train beneath twelve stars" align="top"/><br/>
+<a href="https://mx.pinterest.com/pin/59602395063283301/"><img src="https://i.pinimg.com/736x/1a/8f/79/1a8f79f2db698a2609373e2c09151f20.jpg" width="100%" alt="Yoo Joonghyuk, Kim Dokja and Han Sooyoung seated together beside a train window overlooking the galaxy" align="top"/></a><br/>
+<sub>Omniscient Reader's Viewpoint · <a href="https://mx.pinterest.com/pin/59602395063283301/">Illustration on Pinterest</a></sub>
 </p>
 
 ### GitHub activity
