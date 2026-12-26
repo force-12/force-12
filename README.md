@@ -26,7 +26,7 @@
 </p>
 
 
-![](./line.svg)
+![](./divider.svg)
 
 I'm **M. Irfan Rahman**, an Information Systems student and developer. I contribute to [Orca](https://github.com/stablyai/orca), where I follow small clues in the interface back to the code. One started with an empty inbox and a button that still had work to do.
 
@@ -36,7 +36,7 @@ I'm **M. Irfan Rahman**, an Information Systems student and developer. I contrib
 - **Documentation** · In-app help and user guides.
 - **Testing** · Account selection and fallback behavior.
 
-![](./line.svg)
+![](./divider.svg)
 
 ### 📚 Projects · <sub>Scenario archive</sub>
 
@@ -68,7 +68,7 @@ A Git remote can change while the menu is open. My [Explorer proposal](https://g
 
 </details>
 
-![](./line.svg)
+![](./divider.svg)
 
 ### 🛡️ Community · <sub>Messages to the Star Stream</sub>
 
@@ -77,7 +77,7 @@ A Git remote can change while the menu is open. My [Explorer proposal](https://g
 | [#82880](https://github.com/stablyai/orca/issues/82880) | Where did my bot reply go? |
 | [#83567](https://github.com/stablyai/orca/issues/83567) | Why does a new chat have no places yet? |
 
-![](./line.svg)
+![](./divider.svg)
 
 ### 🗡️ Tech stack · <sub>Equipment seen in my work</sub>
 
@@ -93,7 +93,7 @@ A Git remote can change while the menu is open. My [Explorer proposal](https://g
 
 <img src="./tools.webp" width="330" alt="Git, Markdown, SVG and WebP"/>
 
-![](./line.svg)
+![](./divider.svg)
 
 ### 📊 GitHub stats · <sub>Public records</sub>
 
@@ -106,7 +106,7 @@ A Git remote can change while the menu is open. My [Explorer proposal](https://g
 
 The calendar uses GHChart and can lag behind GitHub by a day.
 
-![](./line.svg)
+![](./divider.svg)
 
 ### 🎖️ Experience · <sub>Story milestones</sub>
 
@@ -116,7 +116,7 @@ The calendar uses GHChart and can lag behind GitHub by a day.
 - Worked on both sides of a file link, from the menu action to the remote lookup.
 - Compared two account selection ideas, [previewing the next choice](https://github.com/stablyai/orca/pull/67967) and [taking turns](https://github.com/stablyai/orca/pull/69646).
 
-![](./line.svg)
+![](./divider.svg)
 
 ### 🎓 Education & learning · <sub>Training arc</sub>
 
@@ -124,7 +124,7 @@ The calendar uses GHChart and can lag behind GitHub by a day.
 
 The [Activity guide](https://github.com/stablyai/orca/pull/82884) is a small example of how interface wording affects what someone expects a system to do.
 
-![](./line.svg)
+![](./divider.svg)
 
 ### 🕊️ A note from the reader · <sub>End of this chapter</sub>
 
