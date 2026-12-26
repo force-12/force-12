@@ -1,14 +1,11 @@
 <p align="center">
-<img src="./rail.webp" width="100%" alt="M. Irfan Rahman · Night train crossing Seoul" align="top"/><br/>
-<img src="./atlas.gif" width="100%" alt="A cartographer, a conductor and an ink artist on the night train beneath the Star Stream"/>
+<img src="./seoul-night.gif" width="100%" alt="M. Irfan Rahman · Night train crossing Seoul" align="top"/><br/>
+<img src="./portraits.webp" width="100%" alt="Omniscient Reader's Viewpoint · Kim Dokja, Yoo Joonghyuk and Han Sooyoung"/>
 </p>
 
 ### GitHub activity
 
-<a href="https://github.com/force-12?tab=overview"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://gh-heat.anishroy.com/api/force-12/svg?darkMode=true&amp;colors=161b22,173c59,166b96,29afd1,82faff"/>
-  <img width="100%" alt="Daily contributions by force-12 over the past year" src="https://gh-heat.anishroy.com/api/force-12/svg?darkMode=false&amp;colors=ebf0f6,a1e3f0,52bace,127d9e,104a72"/>
-</picture></a>
+<a href="https://github.com/force-12?tab=overview"><picture><source media="(prefers-color-scheme: dark)" srcset="https://gh-heat.anishroy.com/api/force-12/svg?darkMode=true&amp;colors=161b22,173c59,166b96,29afd1,82faff"/><img width="100%" alt="Daily contributions by force-12 over the past year" src="https://gh-heat.anishroy.com/api/force-12/svg?darkMode=false&amp;colors=ebf0f6,a1e3f0,52bace,127d9e,104a72"/></picture></a>
 
 <p align="center">
 <a href="https://github.com/stablyai/orca/issues?q=is%3Aissue+author%3Aforce-12"><img src="https://img.shields.io/github/issues-search?query=repo%3Astablyai%2Forca%20author%3Aforce-12%20is%3Aissue&amp;label=Issues&amp;color=176484&amp;style=flat&amp;labelColor=132238" alt="Issues by force-12 in Orca"/></a> <a href="https://github.com/stablyai/orca/issues?q=is%3Apr+author%3Aforce-12"><img src="https://img.shields.io/github/issues-search?query=repo%3Astablyai%2Forca%20author%3Aforce-12%20is%3Apr&amp;label=Pull%20requests&amp;color=156573&amp;style=flat&amp;labelColor=132238" alt="Pull requests by force-12 in Orca"/></a> <a href="https://github.com/stablyai/orca/issues?q=is%3Amerged+author%3Aforce-12"><img src="https://img.shields.io/github/issues-search?query=repo%3Astablyai%2Forca%20author%3Aforce-12%20is%3Amerged&amp;label=Merged&amp;color=875922&amp;style=flat&amp;labelColor=132238" alt="Merged by force-12 in Orca"/></a>
