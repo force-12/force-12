@@ -1,6 +1,6 @@
 <p align="center">
 <img src="./midnight.gif" width="100%" alt="M. Irfan Rahman · A night train beneath twelve stars" align="top"/><br/>
-<a href="https://mx.pinterest.com/pin/59602395063283301/"><img src="./breeze-train.webp" width="100%" alt="Yoo Joonghyuk, Kim Dokja and Han Sooyoung sway gently as stars drift past the train window" align="top"/></a><br/>
+<a href="https://mx.pinterest.com/pin/59602395063283301/"><img src="./night-wind.webp" width="100%" alt="Yoo Joonghyuk, Kim Dokja and Han Sooyoung sway gently as stars drift past the train window" align="top"/></a><br/>
 <sub>Omniscient Reader's Viewpoint · <a href="https://mx.pinterest.com/pin/59602395063283301/">Illustration on Pinterest</a></sub>
 </p>
 
