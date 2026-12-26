@@ -1,7 +1,0 @@
-<svg xmlns:xlink="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" width="1200" height="174" viewBox="0 0 1200 174" font-family="Arial,sans-serif" fill="#effaff">
-<defs><linearGradient id="sky" x2="0" y2="1"><stop stop-color="#060e27"/><stop offset=".5" stop-color="#195499"/><stop offset=".83" stop-color="#9995d5"/><stop offset="1" stop-color="#ffbf88"/></linearGradient>
-<radialGradient id="light"><stop stop-color="#82eaff" stop-opacity=".8"/><stop offset="1" stop-color="#459aff" stop-opacity="0"/></radialGradient>
-<path id="star" d="M0 -13L3 -3 12 0 3 3 0 13 -3 3 -12 0 -3 -3Z"/>
-</defs><rect width="1200" height="174" fill="#071329"/><rect x="13" y="13" width="1174" height="148" fill="#0b2141" stroke="#69cfff" stroke-width="2"/>
-<text x="52" y="65" font-size="32" fill="#9deaff" letter-spacing="4">MAIN SCENARIO</text><text x="50" y="125" font-size="46" font-weight="bold">Find the missing reply</text>
-<path d="M840 38V136" stroke="#467497" stroke-width="2"/><text x="900" y="103" font-size="42" fill="#ffdb8b">CLEARED</text></svg>
