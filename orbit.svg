@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="320" viewBox="0 0 1080 320" role="img" aria-labelledby="title">
+<title id="title">M. Irfan Rahman — @force-12 · Twelve points in orbit</title>
+<defs>
+<radialGradient id="sky" cx="82%" cy="55%" r="65%"><stop stop-color="#193f56"/><stop offset="1" stop-color="#0a1026"/></radialGradient>
+<linearGradient id="core" x2=".7" y2="1"><stop stop-color="#a1ffde"/><stop offset=".54" stop-color="#40d4cc"/><stop offset="1" stop-color="#3276bc"/></linearGradient>
+<pattern id="dust" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#97cbea" opacity=".23"/></pattern>
+</defs>
+<rect width="1080" height="320" rx="24" fill="url(#sky)"/>
+<rect width="1080" height="320" rx="24" fill="url(#dust)"/>
+<path d="M60 96h54" stroke="#ffad66" stroke-width="7"/>
+<text x="135" y="107" font-family="Consolas,monospace" font-size="36" letter-spacing="3" fill="#89f5dc">@force-12</text>
+<text x="55" y="221" font-family="Arial,sans-serif" font-size="81" font-weight="700" letter-spacing="-3" fill="#f6f8ff">M. Irfan Rahman</text>
+<g transform="translate(875 160)">
+<g fill="none" stroke="#84dfe1">
+<circle r="182" opacity=".18"/><circle r="123" opacity=".52" stroke-width="2"/>
+<circle r="90" stroke-dasharray="2 6" opacity=".6"/>
+<ellipse rx="189" ry="39" transform="rotate(-32)" stroke-width="3"/>
+</g>
+<circle r="61" fill="url(#core)"/>
+<path d="M-189 0A189 39 0 0 0 189 0" transform="rotate(-32)" fill="none" stroke="#d6fffa" stroke-width="4"/>
+<circle cx="0.00" cy="-123.00" r="11" fill="#ffad66"/>
+<circle cx="61.50" cy="-106.52" r="5" fill="#bafff2"/>
+<circle cx="106.52" cy="-61.50" r="5" fill="#bafff2"/>
+<circle cx="123.00" cy="-0.00" r="5" fill="#bafff2"/>
+<circle cx="106.52" cy="61.50" r="5" fill="#bafff2"/>
+<circle cx="61.50" cy="106.52" r="5" fill="#bafff2"/>
+<circle cx="0.00" cy="123.00" r="5" fill="#bafff2"/>
+<circle cx="-61.50" cy="106.52" r="5" fill="#bafff2"/>
+<circle cx="-106.52" cy="61.50" r="5" fill="#bafff2"/>
+<circle cx="-123.00" cy="0.00" r="5" fill="#bafff2"/>
+<circle cx="-106.52" cy="-61.50" r="5" fill="#bafff2"/>
+<circle cx="-61.50" cy="-106.52" r="5" fill="#bafff2"/>
+</g></svg>
