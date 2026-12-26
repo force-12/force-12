@@ -14,7 +14,8 @@
 <p align="center"><img src="./type.svg" width="520" alt="Information Systems · Developer"/></p>
 <p align="center">
 <img src="./stories.webp" width="100%" alt="Blue pages joining a constellation, golden blade arcs and flowing violet ink"/><br/>
-<img src="./0.webp" width="216" alt="Kim Dokja reading his phone"/> <img src="./1.webp" width="216" alt="Yoo Joonghyuk drawing his sword"/> <img src="./2.webp" width="216" alt="Han Sooyoung surrounded by pages"/>
+<a href="https://giphy.com/gifs/kim-dokja-omniscient-reader-han-sooyoung-joAu7iOWDOI2bdcDeF"><img width="25%" align="middle" src="https://media.giphy.com/media/joAu7iOWDOI2bdcDeF/giphy.gif" alt="ORV portrait"/></a><a href="https://giphy.com/gifs/orv-kim-dokja-yoo-joonghyuk-Q7buttG0hB0x7ispUM"><img width="48%" align="middle" src="https://media.giphy.com/media/Q7buttG0hB0x7ispUM/giphy.gif" alt="Yoo Joonghyuk, Han Sooyoung and Kim Dokja in a car"/></a><a href="https://giphy.com/gifs/orv-kim-dokja-omniscient-reader-PTeydpTTa9am7wqEW7"><img width="24%" align="middle" src="https://media.giphy.com/media/PTeydpTTa9am7wqEW7/giphy.gif" alt="Kim Dokja in his white coat"/></a><br/>
+<sub>ORV fan GIFs via GIPHY · Select a panel for its source</sub>
 </p>
 <p align="center"><b>M. Irfan Rahman · Information Systems student · Developer</b></p>
 <p align="center">
@@ -36,6 +37,8 @@ I'm Irfan. I study Information Systems, and I like following small clues in soft
 ![](./line.svg)
 
 ### 📚 Story archive
+
+<p align="center"><img src="./0.webp" width="216" alt="Kim Dokja reading his phone"/> <img src="./1.webp" width="216" alt="Yoo Joonghyuk drawing his sword"/> <img src="./2.webp" width="216" alt="Han Sooyoung surrounded by pages"/></p>
 
 | Project | Role | Chapter |
 | --- | --- | --- |
